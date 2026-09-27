@@ -128,15 +128,26 @@
         </p>
 
         <h2>Projects</h2>
+        
+        <p>| 2026 &nbsp;<strong>SAPFA: Spectral Audio Partials Frequency Annotator</strong>.
+            Finds the partials of a recording and labels each one with its frequency, nearest note and deviation
+            in cents. Blackman-Harris STFT at four window lengths;
+            peak picking above a median-filtered noise floor with parabolic interpolation; frame-to-frame partial
+            tracking in cents, with gap tolerance and splitting at note changes. Outputs an annotated spectrogram
+            (PNG) and a table of partials (CSV).<br>
+            | <a href="https://github.com/tbimbato/sapfa-audio" target="_blank">[Repository]</a>
+        </p>
 
         <p>| 2026 &nbsp;<strong>Acoustic Space Classification: Classical ML vs Neural Baselines</strong> —
-            Controlled sim-to-real study on room-type recognition from impulse responses (IRs). Six interpretable
-            acoustic parameters (RT60, EDT, C80, D50, Ts, DRR) with classical classifiers, benchmarked against
-            CNNs and a pretrained ResNet18 on the identical protocol: trained on simulated rooms
-            (pyroomacoustics), tested on real held-out rooms from BUT ReverbDB, AIR and ACE.
-            The physical features transfer more robustly than the learned representation
-            (accuracy drop from simulation to real rooms: 0.37 vs 0.52), and the gap widens as the simulator is
-            made more physically realistic. Includes a published 5,000-RIR synthetic dataset with a datasheet.<br>
+            Room-type recognition from impulse responses (IRs), trained on simulated rooms only (pyroomacoustics)
+            and tested on 17 real rooms never seen in training, from BUT ReverbDB, AIR and ACE. Six ISO 3382
+            parameters (RT60, EDT, C80, D50, Ts, DRR) with four classical classifiers, against four CNNs from 24k
+            to 11M parameters, five seeds each. Grouped by acoustic type, the parameters put 15 of the 17 rooms in
+            the right group against 10 for the majority baseline, and no neural run reaches the weakest classical
+            model; by room function (office against meeting room) no model beats the baseline. The difference is
+            not significant (exact McNemar over rooms, p = 0.125): 17 rooms, close to every labelled real room
+            publicly available. Includes a published 5,000-RIR synthetic dataset with a
+            datasheet.<br>
             | <a href="https://github.com/tbimbato/ASC-26" target="_blank">[Repository]</a>
             | <a href="https://doi.org/10.5281/zenodo.21771185" target="_blank">[Dataset DOI]</a>
         </p>
@@ -152,6 +163,8 @@
             reverbs of rooms that could not be built.<br>
             | <a href="https://github.com/tbimbato/MCP_RiR" target="_blank">[Repository]</a>
         </p>
+
+
 
 
         <p>| 2026 &nbsp;<strong>Helsinki Urban Noise Analysis: Hourly L<sub>Aeq</sub> Time-Series Modelling</strong> —
