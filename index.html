@@ -4,7 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tommi Bimbato</title>
+    <title>Tommi Bimbato · Machine learning and acoustics</title>
+    <link rel="canonical" href="https://tbimbato.github.io/">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <meta name="description"
         content="MSc student in Data Science at Uppsala University. Acoustic scene classification, machine learning and signal processing. Former architect.">
     <meta property="og:type" content="website">
@@ -12,6 +14,24 @@
     <meta property="og:title" content="Tommi Bimbato">
     <meta property="og:description"
         content="MSc student in Data Science at Uppsala University. Acoustic scene classification, machine learning and signal processing. Former architect.">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Tommi Bimbato",
+        "url": "https://tbimbato.github.io/",
+        "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Uppsala University"
+        },
+        "sameAs": [
+            "https://github.com/tbimbato",
+            "https://orcid.org/0009-0003-0667-3230",
+            "https://www.linkedin.com/in/tommi-bimbato/"
+        ]
+    }
+    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -134,17 +154,19 @@
             in cents. Blackman-Harris STFT at four window lengths;
             peak picking above a median-filtered noise floor with parabolic interpolation; frame-to-frame partial
             tracking in cents, with gap tolerance and splitting at note changes. Outputs an annotated spectrogram
-            (PNG) and a table of partials (CSV).<br>
+            and a table of partials.<br>
             | <a href="https://github.com/tbimbato/sapfa-audio" target="_blank">[Repository]</a>
         </p>
 
         <p>| 2026 &nbsp;<strong>Acoustic Space Classification: Classical ML vs Neural Baselines</strong> —
-            Room-type recognition from impulse responses (IRs), trained on simulated rooms only (pyroomacoustics)
-            and tested on 17 real rooms never seen in training, from BUT ReverbDB, AIR and ACE. Six ISO 3382
-            parameters (RT60, EDT, C80, D50, Ts, DRR) with four classical classifiers, against four CNNs from 24k
-            to 11M parameters. Grouped by acoustic type, the parameters place 15 of the 17 rooms correctly
-            (majority baseline 10) and every classical model scores above all 20 neural runs.
-            Includes a published 5,000-RIR synthetic dataset with a datasheet.<br>
+            Recognises the type of a real room from its impulse response, with models trained only on simulated
+            rooms (pyroomacoustics). Tested on 17 real rooms from public datasets (BUT ReverbDB, AIR, ACE).
+            Six standard room-acoustic parameters with four classical classifiers, compared with four CNNs.
+            With rooms grouped by acoustic type, every classical model puts 15 of the 17 rooms in the right group,
+            while always guessing the most common group gets 10. Every classical model also scores above all 20
+            CNN runs (four networks, five seeds each). With only 17 rooms, none of these differences is
+            statistically significant. The synthetic dataset (5,000 impulse responses) is published on Zenodo
+            with a datasheet.<br>
             | <a href="https://github.com/tbimbato/ASC-26" target="_blank">[Repository]</a>
             | <a href="https://doi.org/10.5281/zenodo.21771185" target="_blank">[Dataset DOI]</a>
         </p>
